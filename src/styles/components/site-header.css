@@ -117,6 +117,8 @@
 
 	/* Od tabletu výš je menu vždy vidět a hamburger zmizí */
 	@media (min-width: 48rem) {
+		/* Checkbox i hamburger na desktopu nepotřebujeme, menu je vidět vždy */
+		.site-header__toggle,
 		.site-header__burger {
 			display: none;
 		}
